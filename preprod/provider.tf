@@ -1,10 +1,10 @@
 terraform { 
   backend "azurerm" {
-    resource_group_name  = "brijesh_RG12"                     # Can be passed via `-backend-config=`"resource_group_name=<resource group name>"` in the `init` command.
-    storage_account_name = "allmembersstorag"                              # Can be passed via `-backend-config=`"storage_account_name=<storage account name>"` in the `init` command.
-    container_name       = "jindalstatefile"
-    subscription_id = "8c84403a-3405-4e76-b4b7-c5eb9767a3e0"                               # Can be passed via `-backend-config=`"container_name=<container name>"` in the `init` command.
-    key                  = "preprod.tfstate"                # Can be passed via `-backend-config=`"key=<blob key name>"` in the `init` command.
+    resource_group_name  = ""                     # Can be passed via `-backend-config=`"resource_group_name=<resource group name>"` in the `init` command.
+    storage_account_name = "datastorehub43"                              # Can be passed via `-backend-config=`"storage_account_name=<storage account name>"` in the `init` command.
+    container_name       = "statefiless"
+    subscription_id = "f0ea4d91-8845-4cde-80fa-52ca5703a10a"                               # Can be passed via `-backend-config=`"container_name=<container name>"` in the `init` command.
+    key                  = "dev.tfstate"                # Can be passed via `-backend-config=`"key=<blob key name>"` in the `init` command.
   }
 
   required_providers {
@@ -17,5 +17,5 @@ terraform {
 
 provider "azurerm" {
   features {}
-subscription_id = "8c84403a-3405-4e76-b4b7-c5eb9767a3e0"
+subscription_id = "f0ea4d91-8845-4cde-80fa-52ca5703a10a"
 }
