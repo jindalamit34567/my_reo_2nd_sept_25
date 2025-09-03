@@ -4,7 +4,7 @@ terraform {
     storage_account_name = "datastorehub43"                              # Can be passed via `-backend-config=`"storage_account_name=<storage account name>"` in the `init` command.
     container_name       = "statefiless"
     subscription_id = "f0ea4d91-8845-4cde-80fa-52ca5703a10a"                               # Can be passed via `-backend-config=`"container_name=<container name>"` in the `init` command.
-    key                  = "dev.tfstate"                # Can be passed via `-backend-config=`"key=<blob key name>"` in the `init` command.
+    key                  = "preprod.tfstate"                # Can be passed via `-backend-config=`"key=<blob key name>"` in the `init` command.
   }
 
   required_providers {

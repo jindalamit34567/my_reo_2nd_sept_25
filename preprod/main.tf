@@ -7,3 +7,7 @@ module "myva-storage" {
   source     = "..//..//storage_account"
 }
   
+
+module "myva-rg1" {
+  source = "..//..//resource_group"
+}
